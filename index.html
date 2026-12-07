@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!--
+  ===================================================================
+  DETRÁS DE TODO · LANDING · A · REVISTA
+  ===================================================================
+  PASO 1 · LLENA ESTAS VARIABLES (lo que dejes vacío no aparece en la página)
+  PASO 2 · Sube la imagen og-detrasdetodo.jpg a la raíz de www.detrasdetodo.mx
+           (es la que aparece al compartir el link en WhatsApp y LinkedIn).
+  ===================================================================
+-->
+<script>
+window.DT_CONFIG = {
+  youtube:       "https://www.youtube.com/@detrasdetodo_podcast",
+  spotify:       "",   // ej. "https://open.spotify.com/show/XXXXXXXX"
+  applePodcasts: "",   // ej. "https://podcasts.apple.com/mx/podcast/XXXXXXXX"
+
+  // Fotografía industrial (se muestra en duotono tinta + papel).
+  // url: link a la imagen (JPG o WebP, ~1600 px de ancho). pie: texto del pie de foto.
+  // alt: descripción de lo que se ve, para lectores de pantalla.
+  //   [0] Hero   [1] Separador después de "Nuestro propósito"   [2] Separador después de "Episodios"
+  // Fotos de ejemplo de Unsplash (licencia gratuita); créditos en el comentario de abajo.
+  // Las fotos de ejemplo viven en assets/fotos/ en dos tamaños (-800 y -1600); la página
+  // arma el srcset sola. Para usar tus propias fotos, pon aquí su URL (también acepta
+  // URLs de Unsplash con w=1600: genera la versión w=800 en automático).
+  fotos: [
+    { url: "assets/fotos/empaque-1600.webp",
+      pie: "Línea de empaque",
+      alt: "Línea de empaque de fruta: personas con uniforme y cofia seleccionan manzanas sobre varias bandas transportadoras dentro de una nave industrial." },
+    { url: "assets/fotos/banda-1600.webp",
+      pie: "Banda transportadora con cajas",
+      alt: "Centro automatizado con bandas transportadoras curvas que mueven cajas de cartón, bajo pasarelas y escaleras industriales." },
+    { url: "assets/fotos/bodega-1600.webp",
+      pie: "Bodega de distribución",
+      alt: "Pasillo de una bodega de distribución con estanterías altas llenas de cajas a la derecha y contenedores apilados sobre el piso." }
+  ],
+  // true: los espacios sin URL muestran un marcador de posición.
+  // false: los espacios sin URL se ocultan (déjalo en false al publicar).
+  mostrarMarcadores: false,
+
+  // Episodios, del MÁS RECIENTE al más antiguo.
+  // numero: se muestra como expediente ("1" o "001" se ven como EXP. 001).
+  // pregunta: el título del episodio. descripcion: una línea.
+  // youtube: el link del video o solo su ID de 11 caracteres.
+  //   Mientras un episodio no tenga link de YouTube se muestra como "Próximamente".
+  //   Si ningún episodio tiene link, las tarjetas salen en orden 001, 002, 003 sin destacado.
+  // invitado (opcional): solo en episodios con invitado. Agrega la etiqueta "CON INVITADO".
+  //   invitado: { nombre: "Nombre Apellido", cargo: "Director General", empresa: "Empresa", linkedin: "https://..." },
+  //   linkedin (opcional): si está, el nombre del invitado se vuelve link a su perfil.
+  episodios: [
+    {
+      numero: "004",
+      pregunta: "La primera plática con el dueño y cómo se empieza a hablar de precio.",
+      descripcion: "Cómo se gana la confianza en la primera reunión y en qué momento sale el tema del precio.",
+      duracion: "20 min",
+      fecha: "",                    // AAAA-MM-DD
+      youtube: "",
+      spotify: "",                  // link directo al episodio (opcional)
+      apple: ""                     // link directo al episodio (opcional)
+    },
+    {
+      numero: "003",
+      pregunta: "¿Qué cambia cuando llegas a dirigir una empresa industrial que ya existe?",
+      descripcion: "Nuestra primera entrevista: Carlos Porragas cuenta qué encontró al llegar a Corcimex y cómo se opera una empresa industrial en México.",
+      invitado: { nombre: "Carlos Porragas", cargo: "CEO", empresa: "Corcimex", linkedin: "https://mx.linkedin.com/in/carlosporragas" },
+      duracion: "20 min",
+      fecha: "",
+      youtube: "",
+      spotify: "",
+      apple: ""
+    },
+    {
+      numero: "002",
+      pregunta: "¿Cómo se encuentra una empresa para comprar, si casi ninguna está en venta?",
+      descripcion: "Dónde se busca, cómo se filtra y cómo se llega a dueños que no han pensado en vender.",
+      duracion: "20 min",
+      fecha: "",
+      youtube: "",
+      spotify: "",
+      apple: ""
+    },
+    {
+      numero: "001",
+      pregunta: "¿Por qué comprar una empresa en vez de empezarla?",
+      descripcion: "Comprar o construir: cuándo le conviene a un grupo adquirir, por qué un search fund y quién llega mejor posicionado a una compra en México.",
+      duracion: "20 min",
+      fecha: "",
+      youtube: "",
+      spotify: "",
+      apple: ""
+    }
+  ]
+};
+</script>
+
+<!--
+  CRÉDITOS DE FOTOGRAFÍA (Unsplash, licencia Unsplash: uso gratuito, sin atribución obligatoria)
+  [0] Hero · Línea de empaque · Arno Senoner
+      https://images.unsplash.com/photo-1651525670114-2b8117390b28
+  [1] Separador · Banda transportadora con cajas · Hyundai Motor Group
+      Perfil: https://unsplash.com/@hyundaimotorgroup
+      https://images.unsplash.com/photo-1701328778019-e95dedbf5346
+      (sustituye a "Planta de manufactura" de Ant Rozetsky, photo-1496247749665-49cf5b1022e9,
+       que en duotono quedaba casi como un bloque negro)
+  [2] Separador · Bodega de distribución · Alberto Rodríguez
+      Perfil: https://unsplash.com/@albertorodriguez
+      https://images.unsplash.com/photo-1684695749267-233af13276d0
+  Antes de publicar, confirma la página de cada foto en Unsplash buscándola desde el perfil del fotógrafo.
+-->
+<title>Detrás de Todo · Podcast sobre invertir en y operar empresas B2B en México</title>
+<meta name="description" content="Eduardo Correa y Gerardo Hinojosa platican cómo se compran y se operan las empresas B2B en México, desde la mirada del inversionista y la del operador. Una pregunta por episodio.">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="canonical" href="https://www.detrasdetodo.mx/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Detrás de Todo">
+<meta property="og:title" content="Detrás de Todo · Podcast sobre invertir en y operar empresas B2B en México">
+<meta property="og:description" content="Un espacio para hablar de cómo se invierte en y operan las empresas B2B en México. Con Eduardo Correa y Gerardo Hinojosa.">
+<meta property="og:url" content="https://www.detrasdetodo.mx/">
+<meta property="og:image" content="https://www.detrasdetodo.mx/og-detrasdetodo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Detrás de Todo con Eduardo Correa y Gerardo Hinojosa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Detrás de Todo · Podcast sobre invertir en y operar empresas B2B en México">
+<meta name="twitter:description" content="Un espacio para hablar de cómo se invierte en y operan las empresas B2B en México. Con Eduardo Correa y Gerardo Hinojosa.">
+<meta name="twitter:image" content="https://www.detrasdetodo.mx/og-detrasdetodo.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F1EA'/%3E%3Cpath d='M11 12h15c11 0 17 7 17 20s-6 20-17 20H11z' fill='none' stroke='%23FF5A1F' stroke-width='4'/%3E%3Cpath d='M35 21h7v8h6v7h-6v10c0 2 1 3 3 3h3v6c-2 .6-4 1-6 1-5 0-7-3-7-8V36h-4v-7h4z' fill='%231A1A1A'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&amp;display=swap">
+
+<style>
+/* ===== Tokens ===== */
+:root{
+  /* Paleta */
+  --papel:#F4F1EA;            /* fondo principal */
+  --papel-profundo:#EAE5DA;   /* secciones alternas y marcadores de foto */
+  --blanco:#FFFFFF;           /* solo tarjetas */
+  --tinta:#1A1A1A;            /* titulares y botón principal */
+  --grafito:#4A4845;          /* texto corrido (7.3:1 o más) */
+  --gris:#8A847A;             /* solo líneas y elementos decorativos (3.3:1, no apto para texto chico) */
+  --gris-texto:#66615A;       /* metadatos y etiquetas (5.4:1 papel, 4.8:1 papel profundo) */
+  --linea:#D8D2C6;
+  --naranja:#FF5A1F;          /* SOLO contorno del logo y subrayado de links al pasar el cursor */
+  --oscuro:#22211F;           /* única sección oscura: el cierre */
+  --oscuro-texto:#B8B2A7;     /* secundario sobre oscuro (7.6:1) */
+  --oscuro-linea:#3D3B37;
+
+  /* Tipografía */
+  --f-sans:'Archivo', 'Archivo Respaldo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-serif:'Newsreader', 'Newsreader Respaldo', Georgia, 'Times New Roman', serif;
+  --f-mono:'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --f-titular:var(--f-serif);
+
+  /* Espaciado */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px; --s-8:64px;
+  --pad-x:clamp(20px, 4.5vw, 64px);
+  /* Una sola escala vertical: --sec-y entre secciones, --gap-bloque entre bloques, --s-5 dentro de un bloque */
+  --sec-y:clamp(48px, 7vw, 104px);
+  --gap-bloque:clamp(28px, 4vw, 48px);
+  --max:1312px;
+  --header-h:64px;
+
+  --t-body:clamp(16px, 0.35vw + 14.6px, 18px);
+  --t-lead:clamp(17px, 0.5vw + 14.8px, 20px);
+  /* Jerarquía: el tagline del hero (36 a 62px) es lo más grande; los H2 quedan un escalón abajo */
+  --t-h2:clamp(30px, 2.6vw + 10px, 48px);
+  --t-h2-largo:clamp(28px, 2vw + 12px, 42px);
+  --t-h3:clamp(24px, 0.8vw + 16px, 30px);
+  /* Reglas: tinta abre un bloque o un elemento de una serie; línea solo para bordes de tarjeta y divisores internos */
+  --regla:1px solid var(--tinta);
+  --regla-suave:1px solid var(--linea);
+  --pad-caja-movil:20px;       /* padding interno de tarjetas y cajas por debajo de 600px */
+}
+
+/* ===== SISTEMA DE COMPOSICIÓN =====
+   1. Cabecera de sección: eyebrow con regla de tinta a todo el ancho del contenido.
+      Debajo, H2 a la izquierda y lead a la derecha (desde 960px), alineados ARRIBA:
+      el lead baja lo justo para que su primera línea quede a la altura de la primera del H2.
+   2. Espaciado vertical, tres niveles y nada más:
+      --sec-y entre secciones (y entre una sección y un separador con foto, de los dos lados);
+      --gap-bloque entre bloques dentro de una sección;
+      --s-5 entre elementos de un bloque, --s-2 entre un título de bloque (h3) y su párrafo.
+   3. Reglas: --regla (1px tinta) arriba de cada eyebrow, pilar, bio, hito de la línea de tiempo
+      y bloque destacado. --regla-suave (1px línea) solo en bordes de tarjeta y divisores internos.
+      Sobre fondo oscuro, el equivalente de la tinta es --oscuro-texto.
+   4. Medida: párrafos de lectura a 62ch como máximo; leads a 58ch.
+   5. Lead de sección: si cabe en 1 o 2 líneas, va DEBAJO del H2 (.sec-head__cuerpo--apilado);
+      si es un párrafo, va a la derecha del H2 desde 960px.
+   6. Cajas en móvil (menos de 600px): las tarjetas usan el padding interno --pad-caja-movil.
+   7. Interacciones solo de móvil (bios plegables, carrusel de episodios) son mejora progresiva:
+      sin JS se ve todo el contenido y la cuadrícula normal.
+   ================================== */
+
+/* Respaldos métricos: mientras cargan Archivo y Newsreader, el texto ocupa casi el mismo espacio */
+@font-face{font-family:'Archivo Respaldo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:97%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Newsreader Respaldo';src:local('Georgia'),local('Times New Roman');size-adjust:93%;ascent-override:94%;descent-override:26%;line-gap-override:0%}
+
+/* ===== Base ===== */
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:hidden}
+@supports (overflow-x:clip){html,body{overflow-x:clip}}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--header-h) + 12px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--f-sans);font-weight:400;font-size:var(--t-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--naranja)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+.oscuro :focus-visible{outline-color:var(--papel)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:var(--s-4);top:-80px;z-index:100;background:var(--tinta);color:var(--papel);padding:var(--s-3) var(--s-4);text-decoration:none}
+.skip:focus{top:var(--s-3)}
+[hidden]{display:none!important}
+.wrap{max-width:calc(var(--max) + 2 * var(--pad-x));margin-inline:auto;padding-inline:var(--pad-x)}
+.section{padding-block:var(--sec-y)}
+.section--profundo{background:var(--papel-profundo)}
+.oscuro{background:var(--oscuro);color:var(--papel)}
+.mono{font-family:var(--f-mono);font-size:12px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-texto)}
+.oscuro .mono{color:var(--oscuro-texto)}
+.lead{font-size:var(--t-lead);line-height:1.6;color:var(--grafito);max-width:58ch}
+.nw{white-space:nowrap}
+
+/* ===== Logo (trazos SVG, no depende de la fuente) ===== */
+.logo{width:100%;height:auto;aspect-ratio:4916 / 1056;color:var(--tinta);overflow:visible}
+.oscuro .logo{color:var(--papel)}
+.logo-link{display:block;width:150px;--logo-trazo:52px}
+@media (max-width:420px){.logo-link{width:124px;--logo-trazo:60px}}
+
+/* ===== Íconos de plataforma (colores oficiales) ===== */
+.pi{width:20px;height:20px;flex:none}
+.pi--yt{width:24px;height:17px}
+
+/* ===== Botones ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 20px;border:1px solid var(--tinta);background:transparent;color:var(--tinta);font-family:var(--f-sans);font-weight:600;font-size:15px;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .15s ease, color .15s ease, border-color .15s ease}
+.btn:hover{background:var(--tinta);color:var(--papel)}
+.btn--principal{min-height:56px;padding:14px 26px;background:var(--tinta);color:var(--papel);font-size:16px}
+.btn--principal:hover{background:#000;border-color:#000;color:var(--blanco)}
+.btn--sm{min-height:44px;padding:8px 14px;font-size:14px}
+.oscuro .btn{border-color:var(--papel);color:var(--papel)}
+.oscuro .btn:hover,.oscuro .btn--principal{background:var(--papel);color:var(--tinta)}
+.oscuro .btn--principal:hover{background:var(--blanco);border-color:var(--blanco)}
+.link-plat{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;font-size:15px;color:var(--tinta);text-decoration:underline;text-decoration-color:var(--linea)}
+.link-plat:hover{text-decoration-color:var(--naranja)}
+.link-plat .pi{width:18px;height:18px}
+.link-plat .pi--yt{width:22px;height:16px}
+
+/* ===== Header ===== */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,241,234,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s-5);min-height:var(--header-h)}
+.nav-desktop{display:flex;align-items:center;gap:var(--s-1)}
+.nav-desktop a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--grafito);text-decoration:none}
+.nav-desktop a:hover{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--naranja);text-underline-offset:6px}
+.nav-desktop .num{color:var(--gris-texto)}
+.header-actions{display:flex;align-items:center;gap:var(--s-2)}
+/* Mientras el logo o el CTA del hero se ven, el header no los repite. Conserva su altura (visibility, no display) */
+.site-header .logo-link,.header-actions > .btn{transition:opacity .15s ease, visibility .15s}
+.site-header.hero-a-la-vista .logo-link,.site-header.hero-a-la-vista .header-actions > .btn{opacity:0;visibility:hidden}
+@media (prefers-reduced-motion:reduce){.site-header .logo-link,.header-actions > .btn{transition:none}}
+.site-header.sin-transicion .logo-link,.site-header.sin-transicion .header-actions > .btn{transition:none}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
+.menu-btn .i-close{display:none}
+.menu-btn[aria-expanded="true"] .i-open{display:none}
+.menu-btn[aria-expanded="true"] .i-close{display:block}
+.nav-mobile{border-top:1px solid var(--linea);background:var(--papel)}
+.nav-mobile ul{list-style:none;margin:0;padding:var(--s-2) var(--pad-x) var(--s-5)}
+.nav-mobile a{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-4);min-height:56px;padding-top:14px;border-bottom:1px solid var(--linea);font-family:var(--f-titular);font-size:24px;text-decoration:none}
+.nav-mobile a span{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--gris-texto)}
+@media (max-width:1099px){.nav-desktop{display:none}.menu-btn{display:inline-flex}}
+@media (min-width:1100px){.nav-mobile{display:none!important}}
+.nav-desktop a[aria-current="true"]{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--tinta);text-decoration-thickness:1px;text-underline-offset:6px}
+.nav-mobile a[aria-current="true"]{font-weight:600}
+.nav-mobile .nav-mobile__yt a{display:inline-flex;justify-content:flex-start;align-items:center;gap:8px;min-height:56px;padding-top:0;border-bottom:0;font-family:var(--f-sans);font-size:16px;font-weight:500;text-decoration:underline;text-decoration-color:var(--linea)}
+.menu-abierto{overflow:hidden}
+.nav-mobile{max-height:calc(100dvh - var(--header-h));overflow-y:auto}
+@media (max-width:380px){.header-actions .btn--sm{padding-inline:10px;gap:6px}}
+
+/* ===== Fotografía ===== */
+.foto{display:flex;flex-direction:column;gap:10px}
+.foto__img{position:relative;overflow:hidden;background:var(--papel-profundo)}
+.foto__img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);filter:url(#duo)}
+.foto__marcador{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background-color:var(--papel-profundo);background-image:repeating-linear-gradient(135deg, rgba(26,26,26,.045) 0 1px, transparent 1px 8px);font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris-texto);text-align:center;padding:var(--s-4)}
+.section--profundo .foto__marcador{background-color:var(--papel)}
+.foto figcaption{display:flex;justify-content:space-between;gap:var(--s-4);padding-top:10px;border-top:1px solid var(--tinta);font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto)}
+.foto--banda .foto__img{aspect-ratio:21/8}
+@media (max-width:700px){.foto--banda .foto__img{aspect-ratio:16/9}}
+.separador{padding-block:0}
+/* Después de una sección con fondo propio, el separador deja el mismo aire que deja una sección normal */
+.section--profundo + .separador{padding-top:var(--sec-y)}
+/* Antes de la sección oscura, el separador deja el mismo aire abajo */
+.separador:has(+ .oscuro){padding-bottom:var(--sec-y)}
+/* Encuadre de cada foto: punto de interés al centro de cada espacio */
+[data-foto="0"] .foto__img img{object-position:55% 50%}
+[data-foto="1"] .foto__img img{object-position:50% 58%}
+[data-foto="2"] .foto__img img{object-position:50% 55%}
+@media (max-width:700px){
+  [data-foto="1"] .foto__img img{object-position:38% 55%}
+  [data-foto="2"] .foto__img img{object-position:58% 55%}
+}
+
+/* ===== Hero ===== */
+.sectores{border-block:1px solid var(--linea)}
+.sectores__marco{overflow:hidden}
+.sectores__pista{margin:0;padding-block:14px;font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto);text-align:center;line-height:1.7}
+.sectores__dup{display:none}
+@media (max-width:1099px){
+  .sectores__marco{-webkit-mask-image:linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);mask-image:linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent)}
+  .sectores__pista{display:flex;width:max-content;white-space:nowrap;text-align:left}
+  .sectores__pista > span{padding-right:.6em}
+}
+@media (max-width:1099px) and (prefers-reduced-motion:no-preference){
+  .sectores__dup{display:inline}
+  .sectores__pista{animation:dt-sectores 70s linear infinite}
+}
+@media (max-width:1099px) and (prefers-reduced-motion:reduce){
+  .sectores__marco{overflow-x:auto;scrollbar-width:none}
+  .sectores__marco::-webkit-scrollbar{display:none}
+}
+@keyframes dt-sectores{to{transform:translateX(-50%)}}
+.cta{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-3)}
+.cta__sec{display:flex;flex-wrap:wrap;gap:0 var(--s-5)}
+.link-texto{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;color:var(--grafito);text-decoration:underline;text-decoration-color:var(--linea);text-underline-offset:5px}
+.link-texto:hover{color:var(--tinta);text-decoration-color:var(--naranja)}
+.hosts-line{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-texto)}
+.hosts-line strong{font-weight:500;color:var(--tinta)}
+@media (max-width:479px){.hosts-line > span{display:block}.hosts-line .hosts-line__sep{display:none}}
+@media (max-width:600px){
+  .cta{align-items:stretch}
+  .cta .btn--principal{width:100%}
+  .cta__sec{justify-content:center}
+}
+
+/* ===== Encabezados de sección ===== */
+.sec-head{display:grid;gap:var(--s-5);margin-bottom:var(--gap-bloque)}
+.h2{font-family:var(--f-titular)}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-texto)}
+.oscuro .eyebrow{color:var(--oscuro-texto)}
+
+/* ===== 01 Objetivo ===== */
+.pilares{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5) var(--s-6)}
+@media (min-width:700px){.pilares{grid-template-columns:repeat(3, minmax(0,1fr));gap:var(--s-5)}}
+.pilar{display:flex;flex-direction:column;gap:var(--s-2);padding-top:var(--s-4);border-top:var(--regla)}
+.pilar__num{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;color:var(--gris-texto)}
+.pilar h3{font-family:var(--f-titular)}
+.pilar p{font-size:17px;color:var(--grafito);max-width:62ch}
+.lentes{display:flex;flex-direction:column;gap:6px;padding-top:var(--s-3);border-top:var(--regla)}
+
+/* ===== 02 Nosotros ===== */
+/* Desde 1024px: foto (7 col.) junto a "Cómo nos conocimos" y la cita (4 col.), que miden casi lo mismo.
+   Debajo, las dos bios en dos columnas a todo el ancho: Eduardo a la izquierda y Gerardo a la derecha,
+   en el mismo orden que en la foto. Así ninguna columna se queda sola con un hueco. */
+.nos{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-bloque)}
+.nos .sec-head{margin-bottom:0}
+.nos .sec-head__cuerpo{display:block}
+/* Sin lead al lado, el H2 de Quiénes somos usa el ancho: 3 líneas en vez de 5 desde 1024px */
+.nos .h2{max-width:32ch;text-wrap:balance}
+.nos__lado{display:flex;flex-direction:column;gap:var(--gap-bloque);min-width:0}
+.conductores-foto{width:100%;margin:0}
+.conductores-foto .foto__img{aspect-ratio:1600/902;background:var(--papel)}
+/* Nombres centrados sobre cada persona (centro de cada cara en la foto: 30% y 67% del ancho) */
+.conductores-foto{--nombre-1:30%;--nombre-2:67%}
+.foto .conductores-nombres{position:relative;display:block;min-height:calc(1.5em + 10px)}
+.conductores-nombres span{position:absolute;top:10px;transform:translateX(-50%);white-space:nowrap}
+.conductores-nombres span:first-child{left:var(--nombre-1)}
+.conductores-nombres span:last-child{left:var(--nombre-2)}
+@media (max-width:480px){.foto .conductores-nombres{letter-spacing:.04em}}
+.bios{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-bloque) var(--s-7)}
+.bio{display:flex;flex-direction:column;gap:var(--s-2);padding-top:var(--s-4);border-top:var(--regla)}
+.bio .bio__texto{font-size:17px;color:var(--grafito);max-width:62ch}
+.bio .mono{margin-bottom:var(--s-1)}
+/* Bios plegables (solo menos de 768px y solo con JS): primer párrafo a 4 líneas, el resto detrás de "Leer más" */
+.bio__mas{display:none}
+@media (max-width:767px){
+  .bio--plegada .mono + .bio__texto{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
+  .bio--plegada .bio__texto + .bio__texto{display:none}
+  .bio--plegable .bio__mas{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;padding:0;border:0;background:none;font-family:var(--f-sans);font-size:15px;font-weight:500;color:var(--tinta);text-decoration:underline;text-decoration-color:var(--gris);text-underline-offset:5px;cursor:pointer}
+  .bio--plegable .bio__mas:hover{text-decoration-color:var(--naranja)}
+}
+@media (min-width:768px){.bios{grid-template-columns:repeat(2, minmax(0,1fr))}}
+@media (min-width:1024px){
+  .nos{grid-template-columns:repeat(12, minmax(0,1fr));column-gap:24px}
+  .nos__head{grid-column:1 / -1}
+  .nos__foto{grid-column:1 / 8;grid-row:2;align-self:start}
+  .nos__lado{grid-column:8 / 13;grid-row:2;align-self:start;gap:var(--s-6);padding-left:var(--s-5)}
+  .nos__bios{grid-column:1 / -1;grid-row:3}
+}
+.nos__cierre .lentes__palabras{max-width:30ch;text-wrap:balance}
+@media (max-width:767px){.nos__cierre .lentes__palabras{font-size:24px;line-height:1.2}}
+/* Entre 1024 y 1279px la columna derecha es angosta: la cita pasa debajo de la foto para que las dos columnas midan lo mismo */
+@media (min-width:1024px) and (max-width:1279px){
+  .nos__lado{display:contents}
+  .historia{grid-column:9 / 13;grid-row:2 / span 2;align-self:start}
+  .nos__cierre{grid-column:1 / 8;grid-row:3}
+  .nos__bios{grid-row:4}
+}
+@media (min-width:1024px){.nos__cierre .lentes__palabras{font-size:clamp(24px, 1.2vw + 12px, 30px)}}
+.historia{display:flex;flex-direction:column;gap:var(--s-4)}
+.historia .eyebrow{font-weight:400}
+/* El eyebrow lleva la regla del bloque; el primer hito ya no repite la suya */
+.historia{gap:var(--s-3)}
+.linea-tiempo li:first-child{padding-top:0;border-top:0}
+@media (min-width:640px) and (max-width:1023px){.linea-tiempo li:nth-child(2){padding-top:0;border-top:0}}
+.linea-tiempo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5)}
+.linea-tiempo li{display:flex;flex-direction:column;gap:var(--s-2);padding-top:var(--s-3);border-top:var(--regla)}
+.lt__tag{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-texto)}
+.lt__titulo{font-family:var(--f-titular);font-size:var(--t-h3);line-height:1.15}
+.lt__texto{font-size:16px;color:var(--grafito);max-width:62ch}
+@media (min-width:640px) and (max-width:1023px){.linea-tiempo{grid-template-columns:repeat(2, minmax(0,1fr));gap:var(--s-6)}}
+
+/* ===== 03 Episodios ===== */
+.ep-vacio{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5);padding:clamp(28px, 5vw, 56px);background:var(--blanco);border:1px solid var(--linea)}
+.ep-vacio h3{font-family:var(--f-titular)}
+@media (min-width:900px){.ep-vacio{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}}
+.ep-vacio__acciones{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-4)}
+@media (max-width:600px){.ep-vacio__acciones{align-items:stretch}}
+
+.ep-dest{display:grid;grid-template-columns:minmax(0,1fr);background:var(--blanco);border:1px solid var(--linea)}
+@media (min-width:960px){.ep-dest{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.player{position:relative;aspect-ratio:16/9;background:var(--papel-profundo);overflow:hidden}
+.player__btn{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:var(--tinta);cursor:pointer}
+.player__btn:focus-visible{outline:3px solid var(--papel);outline-offset:-6px}
+.player__btn img{width:100%;height:100%;object-fit:cover}
+.player__play{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;background:var(--tinta);color:var(--papel);font-family:var(--f-sans);font-weight:600;font-size:15px}
+.player__btn:hover .player__play{background:#000}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ep-dest__body{display:flex;flex-direction:column;gap:var(--s-3);padding:clamp(24px, 3vw, 40px)}
+.ep-meta{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto)}
+.ep-meta b{font-weight:500;color:var(--tinta)}
+.ep-dest h3,.ep-card h3{font-family:var(--f-titular)}
+.ep-dest h3 a,.ep-card h3 a{text-decoration:none}
+.ep-dest h3 a:hover,.ep-card h3 a:hover{text-decoration:underline;text-decoration-color:var(--naranja)}
+.ep-empresa{font-size:16px;color:var(--grafito)}
+.chip{display:inline-flex;align-self:flex-start;padding:3px 8px;border:1px solid var(--linea);font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grafito)}
+.plataformas{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:auto;padding-top:var(--s-3)}
+.ep-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5);margin-top:var(--s-5)}
+@media (min-width:600px){.ep-grid{grid-template-columns:repeat(2, minmax(0,1fr))}}
+@media (min-width:1200px){.ep-grid{grid-template-columns:repeat(auto-fit, minmax(260px, 1fr))}}
+.ep-card{position:relative;display:flex;flex-direction:column;background:var(--blanco);border:1px solid var(--linea)}
+.thumb{position:relative;display:block;aspect-ratio:16/9;background:var(--papel-profundo);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb__logo{position:absolute;left:16px;bottom:16px;width:min(46%, 180px);--logo-trazo:40px}
+.player .thumb__logo{width:min(40%, 280px);left:24px;bottom:24px;--logo-trazo:30px}
+.thumb__dur{position:absolute;right:10px;bottom:10px;padding:3px 7px;background:var(--tinta);color:var(--papel);font-family:var(--f-mono);font-size:12px}
+.ep-card__body{display:flex;flex-direction:column;gap:var(--s-2);flex:1;padding:20px}
+.ep-card .plataformas{gap:0 var(--s-4);margin-top:0;padding-top:0}
+.ep-mas{margin-top:var(--s-6)}
+.ep-grid--solo{margin-top:0}
+.ep-desc{font-size:16px;color:var(--grafito)}
+.ep-dest .ep-desc{font-size:17px}
+.ep-card__pie{display:flex;flex-direction:column;gap:var(--s-3);margin-top:auto;padding-top:var(--s-3)}
+.ep-card__pie:empty{display:none}
+/* Invitado: una sola línea con su etiqueta, en el pie de la tarjeta, sin romper título / descripción */
+.ep-invitado{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding-top:var(--s-3);border-top:var(--regla-suave);font-size:15px;line-height:1.4;color:var(--tinta)}
+.ep-invitado__tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto)}
+.ep-dest .ep-invitado{margin-top:var(--s-2)}
+.ep-invitado__link{display:inline-block;padding-block:12px;margin-block:-12px;text-decoration:underline;text-decoration-color:var(--gris);text-underline-offset:3px}
+.ep-invitado__link:hover{text-decoration-color:var(--naranja)}
+.ep-pronto{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto);padding-bottom:var(--s-2)}
+/* Tarjeta "próximamente": sin miniatura 16:9; una cabeza baja con el número de expediente grande */
+.ep-card__cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-4);padding:18px 20px 14px;border-bottom:var(--regla-suave);background:var(--papel)}
+.ep-num{display:flex;flex-direction:column;gap:2px}
+.ep-num__exp{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-texto)}
+.ep-num__n{font-family:var(--f-serif);font-weight:400;font-size:clamp(44px, 2vw + 32px, 60px);line-height:.85;letter-spacing:-.02em;color:var(--tinta);font-variant-numeric:lining-nums tabular-nums}
+.ep-card__dur{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--gris-texto);white-space:nowrap}
+.ep-card--pronto .ep-card__body{padding-top:18px}
+.ep-card__estado{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-texto)}
+.ep-card__cabeza-der{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+/* Aviso único bajo la cuadrícula cuando ningún episodio está publicado */
+.ep-aviso{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-2) var(--s-5);margin-top:var(--s-5)}
+.ep-aviso .lead{font-size:17px}
+/* Carrusel de episodios por debajo de 600px; desde 600px la cuadrícula queda igual */
+.ep-pos{display:none}
+@media (max-width:599px){
+  .ep-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:85%;gap:var(--s-4);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--pad-x));padding:2px var(--pad-x) 6px;scroll-padding-inline:var(--pad-x);scrollbar-width:none}
+  .ep-grid::-webkit-scrollbar{display:none}
+  .ep-grid > *{scroll-snap-align:start}
+  .ep-grid:focus-visible{outline:2px solid var(--tinta);outline-offset:-2px}
+  .ep-pos{display:block;margin-top:var(--s-3);font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--gris-texto)}
+  .ep-card__body,.ep-card__cabeza{padding-inline:var(--pad-caja-movil)}
+  .ep-card__body{padding-block:var(--pad-caja-movil)}
+}
+
+
+/* ===== 05 Escúchanos (única sección oscura) ===== */
+.cierre{padding-bottom:var(--s-6)}
+.cierre__top{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-bloque)}
+@media (min-width:960px){.cierre__top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end;column-gap:var(--s-7)}.cierre__top > .eyebrow{grid-column:1 / -1;align-self:start}}
+.cierre__top > .eyebrow{margin-bottom:calc(var(--s-5) - var(--gap-bloque))}
+.cierre__titulo{display:flex;flex-direction:column;gap:var(--s-5);min-width:0}
+.cierre__logo{width:min(100%, 340px);--logo-trazo:28px}
+.cierre h2{font-family:var(--f-titular)}
+.plataforma-lista{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:var(--s-3);min-width:0}
+.plataforma{grid-column:1 / -1}
+.plataforma{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);min-height:68px;padding:12px 18px;border:1px solid var(--oscuro-linea);color:var(--papel);text-decoration:none;transition:background-color .15s ease, border-color .15s ease}
+.plataforma:hover{border-color:var(--papel)}
+.plataforma--principal{background:var(--papel);border-color:var(--papel);color:var(--tinta)}
+.plataforma--principal:hover{background:var(--blanco);border-color:var(--blanco)}
+.plataforma__izq{display:flex;align-items:center;gap:14px;min-width:0}
+.plataforma .pi{width:28px;height:28px}
+.plataforma .pi--yt{width:32px;height:23px}
+.plataforma__nombre{display:block;font-weight:600;font-size:19px;line-height:1.25}
+.plataforma__meta{display:block;font-family:var(--f-mono);font-size:12px;color:var(--oscuro-texto);overflow-wrap:anywhere}
+.plataforma--principal .plataforma__meta{color:var(--grafito)}
+.plataforma--pronto{grid-column:auto;min-height:48px;padding:8px 0;border:0;border-top:var(--regla-suave);border-top-color:var(--oscuro-linea);color:var(--oscuro-texto);cursor:default}
+.plataforma--pronto:hover{border-color:var(--oscuro-linea)}
+.plataforma--pronto .pi{width:20px;height:20px;filter:grayscale(1);opacity:.6}
+.plataforma--pronto .plataforma__izq{gap:10px}
+.plataforma--pronto .plataforma__nombre{font-weight:500;font-size:15px}
+.plataforma--pronto .plataforma__meta{font-size:11px}
+.plataforma--pronto .plataforma__flecha{display:none}
+.pie{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-6);margin-top:var(--sec-y);padding-top:var(--s-6);border-top:1px solid var(--oscuro-linea)}
+/* Secciones en una fila que hace wrap; cada link en una sola línea */
+.pie__secciones{display:flex;flex-wrap:wrap;gap:0 var(--s-5)}
+.pie__secciones a{white-space:nowrap}
+.pie__col{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pie__titulo{margin-bottom:6px;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oscuro-texto)}
+.pie__col a{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;color:var(--papel);text-decoration:none;font-size:16px}
+.pie__col a:hover{text-decoration:underline;text-decoration-color:var(--naranja)}
+.pie__fin{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-3);padding-top:var(--s-5);border-top:1px solid var(--oscuro-linea)}
+.pie__copy{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oscuro-texto)}
+.pie__arriba{display:inline-flex;align-items:center;min-height:44px;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--papel);text-decoration:none}
+.pie__arriba:hover{text-decoration:underline;text-decoration-color:var(--naranja)}
+/* ===== Movimiento discreto (solo si la persona no pidió reducir movimiento) ===== */
+a{transition:color .15s ease, text-decoration-color .15s ease}
+@media (prefers-reduced-motion:no-preference){
+  .btn:hover,.plataforma:not(.plataforma--pronto):hover{transform:translateY(-1px)}
+  .btn,.plataforma{transition:background-color .15s ease, color .15s ease, border-color .15s ease, transform .15s ease}
+  .rv{transition:opacity .6s ease, transform .6s ease}
+  .rv:not(.rv--in){opacity:.4;transform:translateY(8px)}
+}
+.demo-bar{background:var(--tinta);color:var(--papel);font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:8px var(--pad-x)}
+
+/* ===== Dirección A · Revista ===== */
+.hero-a{padding-bottom:var(--sec-y)}
+.hero-a__grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-bloque);padding-top:clamp(32px, 5vw, 64px)}
+@media (min-width:960px){.hero-a__grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.hero-a__grid:has(> .hero-a__foto[hidden]){grid-template-columns:minmax(0,1fr)}
+.hero-a__texto{display:flex;flex-direction:column;justify-content:flex-start;gap:var(--s-5);min-width:0}
+.hero-a__texto .hosts-line{padding-top:var(--s-3);border-top:var(--regla)}
+/* Regla del hero: texto y foto alineados arriba; desde 960px la foto toma la altura del bloque de texto
+   (con un mínimo), así los dos terminan a la misma altura y no queda hueco debajo del CTA. */
+@media (min-width:960px){
+  .hero-a__grid{align-items:stretch}
+  .hero-a__foto{display:flex;flex-direction:column;min-height:0}
+  .hero-a__foto .foto__img{flex:1 1 auto;aspect-ratio:auto;min-height:clamp(400px, 34vw, 560px)}
+}
+.hero__logo{width:min(100%, 600px);--logo-trazo:24px}
+.tagline{margin-top:var(--s-3);font-family:var(--f-serif);font-weight:400;font-size:clamp(36px, 4.3vw, 62px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.tagline em{font-style:italic;color:var(--grafito)}
+.cta{margin-top:var(--s-2)}
+@media (max-width:959px){.hero-a__foto .foto__img{aspect-ratio:4/3}}
+.h2{font-weight:400;font-size:var(--t-h2);line-height:1.1;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
+#objetivo .h2{font-size:var(--t-h2-largo);max-width:26ch}
+.h2--largo{max-width:26ch;font-size:clamp(32px, 4.2vw, 54px)}
+.sec-head .eyebrow,.eyebrow--regla{padding-top:var(--s-3);border-top:var(--regla)}
+.sec-head__cuerpo{display:grid;gap:var(--s-5)}
+@media (min-width:960px){
+  .sec-head__cuerpo{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:var(--s-7)}
+  .sec-head__cuerpo--apilado{grid-template-columns:minmax(0,1fr);gap:var(--s-4)}
+  .sec-head__cuerpo--apilado .lead{padding-top:0!important}
+  /* La primera línea del lead se alinea con la primera del H2 */
+  .sec-head__cuerpo .lead{padding-top:calc((var(--t-h2) * 1.1 - var(--t-lead) * 1.6) / 2)}
+  #objetivo .sec-head__cuerpo .lead{padding-top:calc((var(--t-h2-largo) * 1.1 - var(--t-lead) * 1.6) / 2)}
+}
+.cierre .eyebrow--regla{border-top-color:var(--oscuro-texto)}
+.pilar h3{font-weight:400;font-size:var(--t-h3);line-height:1.15}
+.lentes__palabras{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:clamp(28px, 3.6vw, 44px);line-height:1.1}
+.bio h3{font-family:var(--f-titular);font-weight:400;font-size:var(--t-h3);line-height:1.15}
+.lt__titulo{font-weight:400}
+.ep-vacio h3{font-weight:400;font-size:clamp(32px, 4vw, 48px);line-height:1.08;margin-top:var(--s-3)}
+.ep-dest h3{font-weight:400;font-size:clamp(30px, 3vw, 40px);line-height:1.1}
+.ep-card h3{font-weight:400;font-size:24px;line-height:1.15}
+.cierre h2{font-weight:400;font-size:clamp(30px, 3.4vw, 44px);line-height:1.12}
+.nav-mobile a{font-weight:400}
+
+</style>
+</head>
+<body class="tema-a">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- Duotono tinta + papel para toda la fotografía -->
+  <filter id="duo" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues="0.102 0.957"/>
+      <feFuncG type="table" tableValues="0.102 0.945"/>
+      <feFuncB type="table" tableValues="0.102 0.918"/>
+    </feComponentTransfer>
+  </filter>
+  <!-- Logo Capas: Archivo convertido a trazos -->
+  <symbol id="logo" viewBox="20 -905 4916 1056">
+    <path d="M40.0 0.0V-688.0H266.0Q350.0 -688.0 396.0 -651.5Q442.0 -615.0 460.5 -540.0Q479.0 -465.0 479.0 -347.0Q479.0 -230.0 459.5 -153.0Q440.0 -76.0 393.0 -38.0Q346.0 0.0 262.0 0.0ZM223.0 -158.0H251.0Q266.0 -158.0 275.0 -164.5Q284.0 -171.0 287.5 -185.5Q291.0 -200.0 292.0 -222.5Q293.0 -245.0 293.0 -276.0V-397.0Q293.0 -429.0 292.0 -453.5Q291.0 -478.0 287.5 -495.0Q284.0 -512.0 275.0 -521.0Q266.0 -530.0 251.0 -530.0H223.0ZM559.0 0.0V-688.0H954.0V-530.0H742.0V-428.0H918.0V-270.0H742.0V-158.0H959.0V0.0ZM1138.0 0.0V-530.0H1006.0V-688.0H1451.0V-530.0H1321.0V0.0ZM1516.0 0.0V-688.0H1765.0Q1842.0 -688.0 1885.0 -660.0Q1928.0 -632.0 1945.5 -584.0Q1963.0 -536.0 1963.0 -477.0Q1963.0 -423.0 1952.0 -375.5Q1941.0 -328.0 1907.0 -293.0L1983.0 0.0H1794.0L1747.0 -231.0H1699.0V0.0ZM1699.0 -376.0H1741.0Q1765.0 -376.0 1772.5 -401.5Q1780.0 -427.0 1780.0 -459.0Q1780.0 -481.0 1776.5 -498.5Q1773.0 -516.0 1765.0 -527.0Q1757.0 -538.0 1741.0 -538.0H1699.0ZM1995.0 0.0 2132.0 -688.0H2388.0L2525.0 0.0H2332.0L2318.0 -101.0H2196.0L2183.0 0.0ZM2217.0 -253.0H2298.0L2277.0 -407.0Q2276.0 -416.0 2274.5 -431.0Q2273.0 -446.0 2271.0 -464.5Q2269.0 -483.0 2266.5 -501.5Q2264.0 -520.0 2262.0 -535.0H2253.0Q2251.0 -516.0 2248.5 -492.5Q2246.0 -469.0 2243.5 -446.5Q2241.0 -424.0 2238.0 -407.0ZM2209.0 -752.0 2267.0 -885.0H2411.0L2412.0 -881.0L2310.0 -752.0ZM2777.0 12.0Q2732.0 12.0 2693.0 3.0Q2654.0 -6.0 2624.0 -29.5Q2594.0 -53.0 2577.0 -95.0Q2560.0 -137.0 2560.0 -204.0Q2560.0 -206.0 2560.0 -213.5Q2560.0 -221.0 2561.0 -225.0H2735.0Q2735.0 -220.0 2735.0 -214.5Q2735.0 -209.0 2735.0 -204.0Q2735.0 -178.0 2740.0 -165.0Q2745.0 -152.0 2753.0 -147.5Q2761.0 -143.0 2771.0 -143.0Q2778.0 -143.0 2783.0 -145.0Q2788.0 -147.0 2792.0 -151.0Q2796.0 -155.0 2798.5 -161.0Q2801.0 -167.0 2802.0 -175.0Q2803.0 -183.0 2803.0 -192.0Q2803.0 -211.0 2793.0 -224.0Q2783.0 -237.0 2766.5 -247.0Q2750.0 -257.0 2729.0 -266.5Q2708.0 -276.0 2685.5 -287.0Q2663.0 -298.0 2642.0 -313.5Q2621.0 -329.0 2604.5 -352.0Q2588.0 -375.0 2578.0 -407.0Q2568.0 -439.0 2568.0 -483.0Q2568.0 -543.0 2585.0 -584.5Q2602.0 -626.0 2632.0 -651.5Q2662.0 -677.0 2699.5 -689.0Q2737.0 -701.0 2778.0 -701.0Q2819.0 -701.0 2855.0 -691.0Q2891.0 -681.0 2918.0 -659.0Q2945.0 -637.0 2960.5 -600.0Q2976.0 -563.0 2976.0 -509.0V-480.0H2804.0V-492.0Q2804.0 -509.0 2802.5 -520.5Q2801.0 -532.0 2796.0 -538.0Q2791.0 -544.0 2779.0 -544.0Q2769.0 -544.0 2763.0 -539.0Q2757.0 -534.0 2755.0 -525.5Q2753.0 -517.0 2753.0 -505.0Q2753.0 -484.0 2763.0 -469.0Q2773.0 -454.0 2790.0 -443.5Q2807.0 -433.0 2828.0 -423.5Q2849.0 -414.0 2871.0 -403.0Q2893.0 -392.0 2914.0 -377.0Q2935.0 -362.0 2952.0 -340.0Q2969.0 -318.0 2979.0 -287.0Q2989.0 -256.0 2989.0 -213.0Q2989.0 -138.0 2963.5 -88.0Q2938.0 -38.0 2891.0 -13.0Q2844.0 12.0 2777.0 12.0Z" style="fill:none;stroke:#FF5A1F;stroke-width:var(--logo-trazo, 22px);stroke-linejoin:miter"/>
+    <path d="M2549.7317245054246 130.56Q2502.4359098410605 130.56 2471.1383482778074 103.98284270763398Q2439.840786714554 77.40568541526795 2424.656533256769 22.72513739228249Q2409.4722797989843 -31.95541063070297 2409.4722797989843 -115.79363099098205Q2409.4722797989843 -198.48753571033478 2424.3036214244366 -251.2303893315792Q2439.1349630498885 -303.9732429528236 2469.533655512333 -329.317021484375Q2499.9323479747773 -354.6608000159264 2545.1449713921547 -354.6608000159264Q2570.406196396351 -354.6608000159264 2589.4434846138956 -347.26210181355475Q2608.48077283144 -339.8634036111832 2622.534832507372 -326.123701608181Q2636.588892183304 -312.3839996051788 2645.559048433304 -293.5419920039177H2650.423705871105V-517.4608000159263H2777.995197532177V120.0H2673.1952385997774L2664.848389544487 62.36452013731003H2659.846289935112Q2645.0958163022997 92.99481416225433 2617.9344079935554 111.77740708112717Q2590.7729996848107 130.56 2549.7317245054246 130.56ZM2595.3794439411163 22.139200565814974Q2616.0787261676787 22.139200565814974 2628.166482132673 10.088401935100556Q2640.254238097668 -1.9623966956138617 2645.6598968946937 -25.260511455535884Q2651.065555691719 -48.558626215457906 2651.065555691719 -82.48837077856064V-135.98962114572524Q2651.065555691719 -162.29279267787933 2647.9135252070428 -181.9774938237667Q2644.7614947223665 -201.66219496965408 2638.124432116747 -214.80594923257829Q2631.4873695111273 -227.9497034955025 2620.711313147545 -234.57141506671906Q2609.9352567839624 -241.19312663793562 2594.8508126592637 -241.19312663793562Q2575.111101036072 -241.19312663793562 2563.0112683451175 -230.20433781266212Q2550.911435654163 -219.21554898738862 2545.410388290882 -196.54720732212067Q2539.909340927601 -173.87886565685272 2539.909340927601 -137.76313964843752V-80.85229444742203Q2539.909340927601 -45.71727644681931 2545.2782304704187 -22.828180769681936Q2550.647120013237 0.060914907455440925 2562.8791105246546 11.100057736635208Q2575.111101036072 22.139200565814974 2595.3794439411163 22.139200565814974ZM3035.2913245129585 130.56Q2971.3143222689628 130.56 2928.9630250632763 105.757900390625Q2886.61172785759 80.95580078124999 2865.842003828287 27.43311805844307Q2845.0722797989843 -26.08956466436385 2845.0722797989843 -111.9182421875Q2845.0722797989843 -199.24367828845976 2866.9684193158146 -252.5654821050167Q2888.8645588326453 -305.88728592157366 2931.5934584319593 -330.27404296875Q2974.322358031273 -354.6608000159264 3036.801734087467 -354.6608000159264Q3099.037208776474 -354.6608000159264 3139.725402572155 -332.1294666254521Q3180.413596367836 -309.59813323497775 3200.3169402372837 -257.96138815760617Q3220.2202841067315 -206.32464308023452 3220.2202841067315 -118.29352367639541V-88.236875H2975.371898756027Q2975.646783099174 -46.1234716796875 2981.102258790731 -18.67591423392296Q2986.557734482288 8.771643211841578 2999.7703998780253 22.12123229026794Q3012.983065273762 35.4708213686943 3036.2971900105476 35.4708213686943Q3050.9868462085724 35.4708213686943 3061.6898680496215 30.662773200273513Q3072.3928898906706 25.854725031852723 3079.237121758461 15.968526684045791Q3086.0813536262513 6.082328336238859 3089.439547368288 -9.24704383969307Q3092.7977411103248 -24.576416015625 3093.062056751251 -45.48162185907364H3219.0623837161065Q3218.79806807518 -0.9782221817970225 3207.054281071424 32.21733728289605Q3195.310494067669 65.41289674758912 3172.2788082039356 87.09923310756683Q3149.247122340202 108.78556946754455 3114.8862793815133 119.67278473377227Q3080.525436422825 130.56 3035.2913245129585 130.56ZM2975.8103907322884 -156.62939988851548H3089.3185655403136Q3089.3185655403136 -184.87672975540164 3086.487997075319 -204.43095468163492Q3083.6574286103246 -223.9851796078682 3077.5479912817477 -236.30427887439728Q3071.438553953171 -248.62337814092638 3061.225349006653 -254.0287786769867Q3051.0121440601347 -259.434179213047 3036.3737445664406 -259.434179213047Q3014.7023110246655 -259.434179213047 3001.8976587069033 -248.2331950354576Q2989.093006389141 -237.03221085786822 2983.1225192558763 -214.4865470325947Q2977.1520321226117 -191.94088320732118 2975.8103907322884 -156.62939988851548ZM3534.795246758461 130.56Q3498.962511327267 130.56 3475.279235434532 118.22659079432488Q3451.5959595417976 105.89318158864975 3440.1546230363847 81.28717855334281Q3428.7132865309713 56.681175518035886 3428.7132865309713 21.561465318202977V-243.37737698078155H3383.7952344822884V-344.1008000159264H3432.5362781643867L3456.1625832223895 -481.2638422989845H3555.970143637657V-344.1008000159264H3620.06591293335V-243.37737698078155H3555.970143637657V-11.450760004520419Q3555.970143637657 8.791185758113855 3562.019125188589 18.709771709442137Q3568.068106739521 28.62835766077042 3585.653381524086 28.62835766077042H3620.06591293335V116.41710037469863Q3606.344974668026 120.41534256219865 3591.2504412138464 123.81626747250557Q3576.1559077596667 127.2171923828125 3561.880953618288 128.88859619140624Q3547.60599947691 130.56 3534.795246758461 130.56ZM3855.280743060112 130.56Q3792.589522647858 130.56 3750.1395294439794 104.96502364873886Q3707.689536240101 79.37004729747773 3686.0209080195427 25.60824348092079Q3664.3522797989845 -28.153560335636143 3664.3522797989845 -111.9182421875Q3664.3522797989845 -196.2482894849777 3686.0209080195427 -249.72741057872773Q3707.689536240101 -303.20653167247775 3750.1395294439794 -328.9336658442021Q3792.589522647858 -354.6608000159264 3855.280743060112 -354.6608000159264Q3918.10940564394 -354.6608000159264 3960.7046393990518 -328.9336658442021Q4003.2998731541634 -303.20653167247775 4025.1258186519144 -249.72741057872773Q4046.951764149666 -196.2482894849777 4046.951764149666 -111.9182421875Q4046.951764149666 -28.153560335636143 4025.1258186519144 25.60824348092079Q4003.2998731541634 79.37004729747773 3960.7046393990518 104.96502364873886Q3918.10940564394 130.56 3855.280743060112 130.56ZM3855.280743060112 30.15121151924133Q3877.723424489498 30.15121151924133 3891.1228800559047 19.38996908068657Q3904.522335622311 8.62872664213181 3910.5185193216803 -15.555174487829213Q3916.5147030210496 -39.739075617790235 3916.5147030210496 -79.1899864077568V-144.16825577974322Q3916.5147030210496 -184.1981167650223 3910.5185193216803 -208.30650443434715Q3904.522335622311 -232.414892103672 3891.1228800559047 -243.33345181941985Q3877.723424489498 -254.2520115351677 3855.280743060112 -254.2520115351677Q3833.4170118260386 -254.2520115351677 3819.967202255726 -243.33345181941985Q3806.5173926854136 -232.414892103672 3800.6533668065076 -208.30650443434715Q3794.789340927601 -184.1981167650223 3794.789340927601 -144.16825577974322V-79.1899864077568Q3794.789340927601 -39.739075617790235 3800.6533668065076 -15.555174487829213Q3806.5173926854136 8.62872664213181 3819.967202255726 19.38996908068657Q3833.4170118260386 30.15121151924133 3855.280743060112 30.15121151924133ZM4238.451724505425 130.56Q4191.155909841061 130.56 4159.858348277808 103.98284270763398Q4128.5607867145545 77.40568541526795 4113.376533256769 22.72513739228249Q4098.192279798985 -31.95541063070297 4098.192279798985 -115.79363099098205Q4098.192279798985 -198.48753571033478 4113.023621424437 -251.2303893315792Q4127.854963049889 -303.9732429528236 4158.253655512333 -329.317021484375Q4188.6523479747775 -354.6608000159264 4233.864971392155 -354.6608000159264Q4259.126196396351 -354.6608000159264 4278.163484613895 -347.26210181355475Q4297.20077283144 -339.8634036111832 4311.254832507372 -326.123701608181Q4325.308892183304 -312.3839996051788 4334.279048433304 -293.5419920039177H4339.143705871105V-517.4608000159263H4466.715197532178V120.0H4361.915238599778L4353.568389544487 62.36452013731003H4348.566289935112Q4333.8158163023 92.99481416225433 4306.654407993556 111.77740708112717Q4279.4929996848105 130.56 4238.451724505425 130.56ZM4284.099443941117 22.139200565814974Q4304.798726167679 22.139200565814974 4316.886482132673 10.088401935100556Q4328.974238097668 -1.9623966956138617 4334.379896894694 -25.260511455535884Q4339.785555691719 -48.558626215457906 4339.785555691719 -82.48837077856064V-135.98962114572524Q4339.785555691719 -162.29279267787933 4336.633525207043 -181.9774938237667Q4333.481494722367 -201.66219496965408 4326.844432116747 -214.80594923257829Q4320.207369511128 -227.9497034955025 4309.431313147545 -234.57141506671906Q4298.655256783963 -241.19312663793562 4283.5708126592635 -241.19312663793562Q4263.831101036072 -241.19312663793562 4251.731268345118 -230.20433781266212Q4239.631435654163 -219.21554898738862 4234.130388290882 -196.54720732212067Q4228.629340927601 -173.87886565685272 4228.629340927601 -137.76313964843752V-80.85229444742203Q4228.629340927601 -45.71727644681931 4233.998230470419 -22.828180769681936Q4239.367120013238 0.060914907455440925 4251.599110524655 11.100057736635208Q4263.831101036072 22.139200565814974 4284.099443941117 22.139200565814974ZM4724.720743060113 130.56Q4662.029522647858 130.56 4619.5795294439795 104.96502364873886Q4577.1295362401015 79.37004729747773 4555.460908019543 25.60824348092079Q4533.792279798985 -28.153560335636143 4533.792279798985 -111.9182421875Q4533.792279798985 -196.2482894849777 4555.460908019543 -249.72741057872773Q4577.1295362401015 -303.20653167247775 4619.5795294439795 -328.9336658442021Q4662.029522647858 -354.6608000159264 4724.720743060113 -354.6608000159264Q4787.54940564394 -354.6608000159264 4830.144639399052 -328.9336658442021Q4872.739873154164 -303.20653167247775 4894.565818651916 -249.72741057872773Q4916.391764149666 -196.2482894849777 4916.391764149666 -111.9182421875Q4916.391764149666 -28.153560335636143 4894.565818651916 25.60824348092079Q4872.739873154164 79.37004729747773 4830.144639399052 104.96502364873886Q4787.54940564394 130.56 4724.720743060113 130.56ZM4724.720743060113 30.15121151924133Q4747.1634244894985 30.15121151924133 4760.562880055904 19.38996908068657Q4773.962335622311 8.62872664213181 4779.958519321681 -15.555174487829213Q4785.954703021051 -39.739075617790235 4785.954703021051 -79.1899864077568V-144.16825577974322Q4785.954703021051 -184.1981167650223 4779.958519321681 -208.30650443434715Q4773.962335622311 -232.414892103672 4760.562880055904 -243.33345181941985Q4747.1634244894985 -254.2520115351677 4724.720743060113 -254.2520115351677Q4702.857011826039 -254.2520115351677 4689.407202255727 -243.33345181941985Q4675.957392685414 -232.414892103672 4670.093366806508 -208.30650443434715Q4664.229340927602 -184.1981167650223 4664.229340927602 -144.16825577974322V-79.1899864077568Q4664.229340927602 -39.739075617790235 4670.093366806508 -15.555174487829213Q4675.957392685414 8.62872664213181 4689.407202255727 19.38996908068657Q4702.857011826039 30.15121151924133 4724.720743060113 30.15121151924133Z" fill="currentColor"/>
+  </symbol>
+  <!-- Íconos oficiales de plataformas -->
+  <symbol id="i-yt" viewBox="0 0 28 20">
+    <path fill="#FF0000" d="M27.4 3.1A3.5 3.5 0 0 0 24.9.6C22.7 0 14 0 14 0S5.3 0 3.1.6A3.5 3.5 0 0 0 .6 3.1C0 5.3 0 10 0 10s0 4.7.6 6.9a3.5 3.5 0 0 0 2.5 2.5C5.3 20 14 20 14 20s8.7 0 10.9-.6a3.5 3.5 0 0 0 2.5-2.5C28 14.7 28 10 28 10s0-4.7-.6-6.9z"/>
+    <path fill="#FFFFFF" d="M11.2 14.3 18.4 10l-7.2-4.3z"/>
+  </symbol>
+  <symbol id="i-spotify" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="12" fill="#1DB954"/>
+    <g fill="none" stroke="#000000" stroke-linecap="round">
+      <path stroke-width="2.4" d="M6 9.2c4-1.3 8.6-1 12.2 1"/>
+      <path stroke-width="2" d="M6.8 12.6c3.3-1 7-.7 9.9.9"/>
+      <path stroke-width="1.6" d="M7.4 15.8c2.6-.7 5.3-.5 7.6.7"/>
+    </g>
+  </symbol>
+  <linearGradient id="g-apple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F452FF"/><stop offset="1" stop-color="#832BC1"/></linearGradient>
+  <symbol id="i-apple" viewBox="0 0 24 24">
+    <rect width="24" height="24" rx="5.5" fill="url(#g-apple)"/>
+    <circle cx="12" cy="10.2" r="2.1" fill="#FFFFFF"/>
+    <rect x="10.9" y="13.4" width="2.2" height="6.4" rx="1.1" fill="#FFFFFF"/>
+    <path d="M8.6 14.2a4.6 4.6 0 1 1 6.8 0M6.6 16.8a7.6 7.6 0 1 1 10.8 0" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo-link" href="#inicio" aria-label="Detrás de Todo, ir al inicio">
+      <svg class="logo" viewBox="0 0 4916 1056" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+    </a>
+    <nav class="nav-desktop" aria-label="Principal">
+      <a href="#objetivo"><span class="num" data-num="objetivo">01</span> Propósito</a>
+      <a href="#nosotros"><span class="num" data-num="nosotros">02</span> Quiénes somos</a>
+      <a href="#episodios"><span class="num" data-num="episodios">03</span> Episodios</a>
+      <a href="#escuchar"><span class="num" data-num="escuchar">05</span> Escúchanos</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--principal btn--sm" data-link="youtubeSuscribir" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1"><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>Suscríbete<span class="sr-only"> en YouTube</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <svg class="i-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <svg class="i-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="menu-movil" class="nav-mobile" aria-label="Menú" hidden>
+    <ul>
+      <li><a href="#objetivo">Nuestro propósito <span data-num="objetivo">01</span></a></li>
+      <li><a href="#nosotros">Quiénes somos <span data-num="nosotros">02</span></a></li>
+      <li><a href="#episodios">Episodios <span data-num="episodios">03</span></a></li>
+      <li><a href="#escuchar">Escúchanos <span data-num="escuchar">05</span></a></li>
+      <li class="nav-mobile__yt"><a class="link-plat" data-link="youtubeSuscribir" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1"><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>Suscríbete en YouTube</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section id="inicio" class="hero hero-a" aria-labelledby="titulo-principal">
+    <div class="wrap hero-a__grid">
+      <div class="hero-a__texto">
+        <p class="hosts-line"><span>Podcast en español</span><span class="hosts-line__sep" aria-hidden="true"> · </span><span>Con Eduardo Correa y Gerardo Hinojosa</span></p>
+        <h1 id="titulo-principal" class="hero__logo"><span class="sr-only">Detrás de Todo</span><svg class="logo" viewBox="0 0 4916 1056" aria-hidden="true" focusable="false"><use href="#logo"/></svg></h1>
+        <p class="tagline">Un espacio para hablar de cómo se invierte en y operan <em>las empresas B2B en México.</em></p>
+        <p class="lead">Una pregunta concreta por episodio, con dos miradas: la del inversionista y la del operador. Para emprendedores, ejecutivos, inversionistas y estudiantes de negocios.</p>
+        <div class="cta">
+          <a id="cta-principal" class="btn btn--principal" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1"><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg><span id="cta-principal-txt">Suscríbete en YouTube</span></a>
+          <div class="cta__sec" id="cta-sec">
+            <a id="cta-suscribir" class="link-plat" data-link="youtubeSuscribir" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1" hidden><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>Suscríbete</a>
+            <a class="link-plat" data-link="spotify" hidden><svg class="pi" aria-hidden="true" focusable="false"><use href="#i-spotify"/></svg>Spotify</a>
+            <a class="link-plat" data-link="apple" hidden><svg class="pi" aria-hidden="true" focusable="false"><use href="#i-apple"/></svg>Apple Podcasts</a>
+          </div>
+          <a class="link-texto" href="#objetivo">Conoce el podcast ↓</a>
+        </div>
+      </div>
+      <figure class="foto hero-a__foto" data-foto="0" data-foto-wrap="0" data-sizes="(min-width: 960px) 40vw, 92vw">
+        <div class="foto__img"><div class="foto__marcador">Fotografía industrial</div></div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="sectores">
+    <div class="wrap sectores__marco" tabindex="0" role="region" aria-label="Sectores">
+      <p class="sectores__pista"><span>Empresas B2B en México · Empaque · Insumos industriales · Distribución especializada · Manufactura · Logística · Y miles más</span><span class="sectores__dup" aria-hidden="true">· Empresas B2B en México · Empaque · Insumos industriales · Distribución especializada · Manufactura · Logística · Y miles más ·</span></p>
+    </div>
+  </div>
+
+  <!-- ============ 01 OBJETIVO ============ -->
+  <section id="objetivo" class="section" aria-labelledby="t-objetivo">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span data-num="objetivo">01</span> · Nuestro propósito</p>
+        <div class="sec-head__cuerpo">
+          <h2 id="t-objetivo" class="h2">Miles de empresas medianas sostienen la economía de México. Casi nadie platica cómo se compran y cómo se operan.</h2>
+          <p class="lead">Fabrican, empacan y distribuyen lo que mueve al país, y rara vez salen en las noticias. Nuestro propósito es abrir esa conversación: cómo se invierte en estas empresas, cómo se dirigen y cómo crecen, entre alguien que busca comprar una y alguien que ya dirige un grupo. De vez en cuando sumamos a quien dirige una de ellas.</p>
+        </div>
+      </div>
+      <ol class="pilares">
+        <li class="pilar"><span class="pilar__num">01</span><h3>Una pregunta por episodio</h3><p>Cada episodio parte de una duda concreta: por qué comprar, cómo encontrar una empresa, cómo hablar de precio, cómo operarla después.</p></li>
+        <li class="pilar"><span class="pilar__num">02</span><h3>Dos miradas</h3><p>Eduardo responde como quien busca comprar una empresa. Gerardo, como quien hace crecer un grupo comprando empresas.</p></li>
+        <li class="pilar"><span class="pilar__num">03</span><h3>Invitados cuando suman</h3><p>De vez en cuando invitamos a quien dirige una de estas empresas, para contrastar lo que platicamos con su experiencia.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="separador wrap" data-foto-wrap="1">
+    <figure class="foto foto--banda" data-foto="1" data-sizes="(min-width: 1440px) 1312px, 92vw">
+      <div class="foto__img"><div class="foto__marcador">Fotografía industrial</div></div>
+    </figure>
+  </div>
+
+  <!-- ============ 02 NOSOTROS ============ -->
+  <section id="nosotros" class="section" aria-labelledby="t-nosotros">
+    <div class="wrap">
+      <div class="nos">
+        <div class="sec-head nos__head">
+          <p class="eyebrow"><span data-num="nosotros">02</span> · Quiénes somos</p>
+          <div class="sec-head__cuerpo">
+            <h2 id="t-nosotros" class="h2">Somos dos. Uno busca comprar una empresa para dirigirla. El otro hace crecer un grupo comprando empresas.</h2>
+          </div>
+        </div>
+        <figure class="foto conductores-foto nos__foto">
+          <div class="foto__img"><img src="assets/conductores-2-1600.webp" srcset="assets/conductores-2-800.webp 800w, assets/conductores-2-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 92vw" width="1600" height="902" alt="Eduardo Correa, a la izquierda, y Gerardo Hinojosa, a la derecha, sonriendo a cámara." loading="lazy" decoding="async"></div>
+          <figcaption class="conductores-nombres"><span>Eduardo Correa</span><span>Gerardo Hinojosa</span></figcaption>
+        </figure>
+        <div class="nos__lado">
+          <div class="historia">
+            <h3 class="eyebrow eyebrow--regla">Cómo nos conocimos</h3>
+            <ol class="linea-tiempo">
+              <li><span class="lt__tag">El origen · 2020–2023</span><span class="lt__titulo">Alta Growth Capital</span><span class="lt__texto">Nos conocimos en Alta Growth Capital: Eduardo llevaba la inversión del fondo en AGH Labels y Gerardo dirigía la empresa.</span></li>
+              <li><span class="lt__tag">Hoy · 2026</span><span class="lt__titulo">Detrás de Todo</span><span class="lt__texto">Hoy uno busca comprar una empresa y el otro hace crecer un grupo con adquisiciones. Juntamos las dos experiencias para platicarlas en voz alta.</span></li>
+            </ol>
+          </div>
+          <div class="lentes nos__cierre">
+            <p class="lentes__palabras">Hemos visto las empresas desde los dos lados: el de quien invierte en ellas y el de quien las dirige. Aquí platicamos lo que hemos aprendido en ambos.</p>
+          </div>
+        </div>
+        <div class="bios nos__bios">
+          <div class="bio">
+            <h3>Eduardo Correa</h3>
+            <p class="mono">La mirada del inversionista</p>
+            <p class="bio__texto">Fundador de Arena Capital, un search fund: un vehículo con el que un emprendedor, con capital de inversionistas, busca comprar y dirigir una sola empresa, casi siempre cuando el dueño se quiere retirar y no tiene sucesión en la familia. Busca comprar y dirigir una empresa industrial en México. Antes trabajó en capital privado en Alta Growth Capital y en banca de inversión en PC Capital, y fundó Esfijo, una marca de ropa y accesorios. Es MBA de Harvard Business School.</p>
+            <p class="bio__texto">En Detrás de Todo trae la mirada de quien emprende a través de una adquisición: cómo se encuentra una empresa, cómo se evalúa y cómo se negocia.</p>
+          </div>
+          <div class="bio">
+            <h3>Gerardo Hinojosa</h3>
+            <p class="mono">La mirada del operador</p>
+            <p class="bio__texto">CEO de SigmaQ México, donde además lleva la estrategia de adquisiciones del grupo. Suma casi 19 años en manufactura: dirigió AGH Labels como segunda generación de la familia, en 2016 trajo a un fondo de capital privado como socio y después llevó la venta de la empresa a SigmaQ. Con su familia fundó Pivot Trust, desde donde invierte y crea negocios nuevos desde cero.</p>
+            <p class="bio__texto">En Detrás de Todo trae la mirada de quien hace crecer un grupo con adquisiciones, y también la de quien emprende desde cero: cuándo conviene comprar, cuándo construir y qué cambia al operar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 EPISODIOS ============ -->
+  <section id="episodios" class="section section--profundo" aria-labelledby="t-episodios">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span data-num="episodios">03</span> · Episodios</p>
+        <div class="sec-head__cuerpo sec-head__cuerpo--apilado">
+          <h2 id="t-episodios" class="h2">Cada episodio, una pregunta concreta y dos maneras de responderla.</h2>
+          <p class="lead" id="episodios-plataformas">Conversaciones de unos 20 minutos en YouTube.</p>
+        </div>
+      </div>
+      <div id="episodios-contenido">
+        <div class="ep-vacio">
+          <div class="stack-txt">
+            <p class="mono">EXP. 001 · Próximamente</p>
+            <h3>¿Por qué comprar una empresa en vez de empezarla?</h3>
+          </div>
+          <div class="ep-vacio__acciones">
+            <p class="lead">Te avisamos en YouTube en cuanto salga.</p>
+            <a class="link-plat" data-link="youtubeSuscribir" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1"><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>Suscríbete en YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="separador separador--espacio wrap" data-foto-wrap="2">
+    <figure class="foto foto--banda" data-foto="2" data-sizes="(min-width: 1440px) 1312px, 92vw">
+      <div class="foto__img"><div class="foto__marcador">Fotografía industrial</div></div>
+    </figure>
+  </div>
+
+
+  <!-- ============ 05 ESCÚCHANOS ============ -->
+  <section id="escuchar" class="section oscuro cierre" aria-labelledby="t-escuchar">
+    <div class="wrap">
+      <div class="cierre__top">
+        <p class="eyebrow eyebrow--regla"><span data-num="escuchar">05</span> · Escúchanos</p>
+        <div class="cierre__titulo">
+          <svg class="logo cierre__logo" viewBox="0 0 4916 1056" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+          <h2 id="t-escuchar" class="h2">Venos o escúchanos donde prefieras.</h2>
+        </div>
+        <div class="plataforma-lista">
+          <a class="plataforma plataforma--principal" data-link="youtubeSuscribir" href="https://www.youtube.com/@detrasdetodo_podcast?sub_confirmation=1">
+            <span class="plataforma__izq"><svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg><span><span class="plataforma__nombre">Suscríbete en YouTube</span><span class="plataforma__meta">@detrasdetodo_podcast</span></span></span>
+            <svg class="plataforma__flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="plataforma" data-link="spotify" data-pronto hidden>
+            <span class="plataforma__izq"><svg class="pi" aria-hidden="true" focusable="false"><use href="#i-spotify"/></svg><span><span class="plataforma__nombre">Spotify</span><span class="plataforma__meta">Escuchar en Spotify</span></span></span>
+            <svg class="plataforma__flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="plataforma" data-link="apple" data-pronto hidden>
+            <span class="plataforma__izq"><svg class="pi" aria-hidden="true" focusable="false"><use href="#i-apple"/></svg><span><span class="plataforma__nombre">Apple Podcasts</span><span class="plataforma__meta">Escuchar en Apple Podcasts</span></span></span>
+            <svg class="plataforma__flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+      <footer class="pie">
+        <nav class="pie__col" aria-label="Secciones">
+          <p class="pie__titulo">Secciones</p>
+          <div class="pie__secciones">
+            <a href="#objetivo">Nuestro propósito</a>
+            <a href="#nosotros">Quiénes somos</a>
+            <a href="#episodios">Episodios</a>
+          </div>
+        </nav>
+        <div class="pie__fin">
+          <p class="pie__copy">© <span id="anio">2026</span> Detrás de Todo</p>
+          <a class="pie__arriba" href="#inicio">Volver arriba ↑</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var C = window.DT_CONFIG || {};
+  var episodios = (C.episodios && C.episodios.length) ? C.episodios : [];
+
+  // ---------- Utilidades ----------
+  function limpio(v) { return typeof v === "string" ? v.trim() : ""; }
+  function el(tag, props) {
+    var e = document.createElement(tag);
+    props = props || {};
+    Object.keys(props).forEach(function (k) {
+      var v = props[k];
+      if (v == null || v === false || v === "") return;
+      if (k === "class") e.className = v;
+      else if (k === "text") e.textContent = v;
+      else if (k === "html") e.innerHTML = v; // solo con constantes internas
+      else if (k.indexOf("on") === 0) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? "" : v);
+    });
+    for (var i = 2; i < arguments.length; i++) {
+      var c = arguments[i];
+      if (c == null || c === false) continue;
+      [].concat(c).forEach(function (n) { if (n != null && n !== false) e.append(n.nodeType ? n : document.createTextNode(n)); });
+    }
+    return e;
+  }
+  function esExterno(url) { return /^https?:\/\//.test(url); }
+  function ytId(v) {
+    v = limpio(v);
+    if (!v) return "";
+    var m = v.match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);
+    if (m) return m[1];
+    return /^[\w-]{11}$/.test(v) ? v : "";
+  }
+  function fecha(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(limpio(s));
+    if (!m) return limpio(s);
+    var d = new Date(+m[1], +m[2] - 1, +m[3]);
+    try { return new Intl.DateTimeFormat("es-MX", { day: "numeric", month: "short", year: "numeric" }).format(d).replace(/\./g, ""); }
+    catch (e) { return s; }
+  }
+  var ICONO = {
+    yt: '<svg class="pi pi--yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>',
+    spotify: '<svg class="pi" aria-hidden="true" focusable="false"><use href="#i-spotify"/></svg>',
+    apple: '<svg class="pi" aria-hidden="true" focusable="false"><use href="#i-apple"/></svg>'
+  };
+  var LOGO = '<svg class="logo" viewBox="0 0 4916 1056" aria-hidden="true" focusable="false"><use href="#logo"/></svg>';
+
+  // ---------- Links globales ----------
+  var yt = limpio(C.youtube).replace(/\/+$/, "");
+  var LINKS = {
+    youtube: yt,
+    youtubeSuscribir: yt ? yt + "?sub_confirmation=1" : "",
+    spotify: limpio(C.spotify),
+    apple: limpio(C.applePodcasts)
+  };
+  var DISPONIBLE = {};
+
+  function aplicarLinks(root) {
+    root.querySelectorAll("[data-link]").forEach(function (a) {
+      var url = LINKS[a.getAttribute("data-link")];
+      if (url) {
+        a.href = url;
+        a.hidden = false;
+        if (esExterno(url)) { a.target = "_blank"; a.rel = "noopener"; }
+      } else if (a.hasAttribute("data-pronto")) {
+        // Plataforma sin link todavía: se muestra atenuada como "Próximamente"
+        a.hidden = false;
+        a.removeAttribute("href");
+        a.classList.add("plataforma--pronto");
+        a.setAttribute("aria-disabled", "true");
+        var meta = a.querySelector(".plataforma__meta");
+        if (meta) meta.textContent = "Próximamente";
+      } else {
+        a.hidden = true;
+        a.removeAttribute("href");
+      }
+    });
+    root.querySelectorAll("[data-texto]").forEach(function (n) {
+      n.textContent = limpio(C[n.getAttribute("data-texto")]);
+    });
+  }
+  document.querySelectorAll("[data-requiere]").forEach(function (n) {
+    n.hidden = !DISPONIBLE[n.getAttribute("data-requiere")];
+  });
+
+  // ---------- Fotografía ----------
+  var fotos = Array.isArray(C.fotos) ? C.fotos : [];
+  document.querySelectorAll("[data-foto]").forEach(function (fig) {
+    var i = +fig.getAttribute("data-foto");
+    var f = fotos[i] || {};
+    var url = limpio(f.url);
+    var pie = limpio(f.pie);
+    var envoltura = fig.closest("[data-foto-wrap]") || fig;
+    if (url) {
+      var caja = fig.querySelector(".foto__img");
+      // srcset: archivos "-1600" con su par "-800", o URLs de Unsplash con w=
+      var srcset = limpio(f.srcset);
+      if (!srcset && /-1600\.(webp|jpe?g|png)$/i.test(url)) srcset = url.replace(/-1600\.(\w+)$/, "-800.$1") + " 800w, " + url + " 1600w";
+      if (!srcset && /images\.unsplash\.com/.test(url) && /[?&]w=\d+/.test(url)) srcset = url.replace(/([?&]w=)\d+/, "$1800") + " 800w, " + url.replace(/([?&]w=)\d+/, "$11600") + " 1600w";
+      var img = document.createElement("img");
+      // Si la imagen no carga, se oculta el espacio completo (figura y separador)
+      img.addEventListener("error", function () { envoltura.hidden = true; });
+      if (srcset) { img.srcset = srcset; img.sizes = fig.getAttribute("data-sizes") || "100vw"; }
+      img.alt = limpio(f.alt) || pie || "Fotografía industrial";
+      img.decoding = "async";
+      img.loading = i === 0 ? "eager" : "lazy";
+      if (i === 0) img.setAttribute("fetchpriority", "high");
+      img.src = url;
+      caja.replaceChildren(img);
+      envoltura.hidden = false;
+    } else {
+      envoltura.hidden = C.mostrarMarcadores === false;
+    }
+  });
+
+  // ---------- Episodios ----------
+  function linksEpisodio(ep, clase) {
+    var id = ytId(ep.youtube || ep.youtubeId);
+    var items = [
+      ["YouTube", id ? "https://www.youtube.com/watch?v=" + id : LINKS.youtube, "yt"],
+      ["Spotify", limpio(ep.spotify) || LINKS.spotify, "spotify"],
+      ["Apple Podcasts", limpio(ep.apple) || LINKS.apple, "apple"]
+    ];
+    return items.filter(function (x) { return x[1]; }).map(function (x) {
+      return el("a", { class: clase, href: x[1], target: "_blank", rel: "noopener", html: ICONO[x[2]] + "<span>" + x[0] + "</span>" });
+    });
+  }
+  function expediente(ep) {
+    var n = limpio(String(ep.numero == null ? "" : ep.numero));
+    if (!n) return "";
+    return "EXP. " + (/^\d+$/.test(n) ? n.padStart(3, "0") : n);
+  }
+  function publicado(ep) { return !!ytId(ep.youtube || ep.youtubeId); }
+  function metaEpisodio(ep, sinDuracion) {
+    var partes = [];
+    var exp = expediente(ep);
+    if (exp) partes.push(el("b", { text: exp }));
+    var cuando = publicado(ep) ? fecha(ep.fecha) : "Próximamente";
+    [cuando, sinDuracion ? "" : limpio(ep.duracion)].forEach(function (t) {
+      if (t) { if (partes.length) partes.push(" · "); partes.push(t); }
+    });
+    return el("p", { class: "ep-meta" }, partes);
+  }
+  function invitadoEpisodio(ep) {
+    var inv = ep.invitado;
+    if (!inv) return null;
+    if (typeof inv === "string") inv = { nombre: inv };
+    var nombre = limpio(inv.nombre);
+    var resto = [limpio(inv.cargo), limpio(inv.empresa)].filter(Boolean).join(", ");
+    if (!nombre && !resto) return null;
+    var perfil = limpio(inv.linkedin);
+    var nodoNombre = null;
+    if (nombre && /^https?:\/\//.test(perfil)) {
+      nodoNombre = el("a", { class: "ep-invitado__link", href: perfil, target: "_blank", rel: "noopener" },
+        nombre, el("span", { class: "sr-only", text: " (perfil de LinkedIn)" }));
+    } else if (nombre) {
+      nodoNombre = nombre;
+    }
+    return el("p", { class: "ep-invitado" },
+      el("span", { class: "ep-invitado__tag", text: "Con invitado" }),
+      el("span", {}, nodoNombre, (nombre && resto) ? ", " : "", resto));
+  }
+  function descEpisodio(ep) {
+    var t = limpio(ep.descripcion);
+    return t ? el("p", { class: "ep-desc", text: t }) : null;
+  }
+  function tituloEpisodio(ep) {
+    return limpio(ep.pregunta) || (expediente(ep) || "Nuevo episodio");
+  }
+  function miniaturaMarca() {
+    return el("span", { class: "thumb__logo", html: LOGO });
+  }
+  function reproductor(ep) {
+    var id = ytId(ep.youtube || ep.youtubeId);
+    var caja = el("div", { class: "player" });
+    if (!id) { caja.append(miniaturaMarca()); return caja; }
+    var titulo = (expediente(ep) ? expediente(ep) + ": " : "") + tituloEpisodio(ep);
+    var btn = el("button", { class: "player__btn", type: "button", "aria-label": "Reproducir " + titulo },
+      el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy", width: "480", height: "360" }),
+      el("span", { class: "player__play", html: ICONO.yt + "<span>Ver episodio</span>" }));
+    btn.addEventListener("click", function () {
+      var f = el("iframe", {
+        src: "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&modestbranding=1",
+        title: titulo,
+        allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+        allowfullscreen: true
+      });
+      caja.replaceChildren(f);
+      f.focus();
+    });
+    caja.append(btn);
+    return caja;
+  }
+  function destacado(ep) {
+    var id = ytId(ep.youtube || ep.youtubeId);
+    var url = id ? "https://www.youtube.com/watch?v=" + id : LINKS.youtube;
+    return el("article", { class: "ep-dest" },
+      reproductor(ep),
+      el("div", { class: "ep-dest__body" },
+        el("p", { class: "mono", text: "Episodio más reciente" }),
+        metaEpisodio(ep),
+        el("h3", {}, el("a", { href: url, target: "_blank", rel: "noopener", text: tituloEpisodio(ep) })),
+        descEpisodio(ep),
+        invitadoEpisodio(ep),
+        el("div", { class: "plataformas" }, linksEpisodio(ep, "btn btn--sm"))));
+  }
+  function numeroCorto(ep) {
+    var n = limpio(String(ep.numero == null ? "" : ep.numero));
+    return /^\d+$/.test(n) ? n.padStart(3, "0") : n;
+  }
+  function tarjeta(ep, hayPublicados) {
+    var id = ytId(ep.youtube || ep.youtubeId);
+    if (!id) {
+      // Sin publicar: el título no es link (no hay video al cual llevar).
+      // "Próximamente" va en la cabeza solo si conviven con episodios publicados;
+      // si ninguno está publicado, el aviso aparece una sola vez debajo de la cuadrícula.
+      var n = numeroCorto(ep);
+      return el("article", { class: "ep-card ep-card--pronto" },
+        el("div", { class: "ep-card__cabeza" },
+          n ? el("p", { class: "ep-num" }, el("span", { class: "ep-num__exp", text: "Exp." }), el("span", { class: "ep-num__n", text: n })) : el("span"),
+          el("div", { class: "ep-card__cabeza-der" },
+            hayPublicados ? el("span", { class: "ep-card__estado", text: "Próximamente" }) : null,
+            ep.duracion ? el("span", { class: "ep-card__dur", text: ep.duracion }) : null)),
+        el("div", { class: "ep-card__body" },
+          el("h3", { text: tituloEpisodio(ep) }),
+          descEpisodio(ep),
+          el("div", { class: "ep-card__pie" }, invitadoEpisodio(ep))));
+    }
+    var url = "https://www.youtube.com/watch?v=" + id;
+    var thumb = el("a", { class: "thumb", href: url, target: "_blank", rel: "noopener", tabindex: "-1", "aria-hidden": "true" },
+      el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy", width: "480", height: "360" }),
+      ep.duracion ? el("span", { class: "thumb__dur", text: ep.duracion }) : null);
+    return el("article", { class: "ep-card" },
+      thumb,
+      el("div", { class: "ep-card__body" },
+        metaEpisodio(ep, true),
+        el("h3", {}, el("a", { href: url, target: "_blank", rel: "noopener", text: tituloEpisodio(ep) })),
+        descEpisodio(ep),
+        el("div", { class: "ep-card__pie" },
+          invitadoEpisodio(ep),
+          el("div", { class: "plataformas" }, linksEpisodio(ep, "link-plat")))));
+  }
+  // Cuadrícula que por debajo de 600px funciona como carrusel (con indicador "1 / N")
+  function cuadricula(lista, clase, hayPublicados) {
+    var grid = el("div", { class: clase }, lista.map(function (ep) { return tarjeta(ep, hayPublicados); }));
+    // Solo es carrusel (y parada de tabulación) por debajo de 600px
+    var mqCarrusel = window.matchMedia("(max-width: 599px)");
+    function modoCarrusel() {
+      if (mqCarrusel.matches && lista.length > 1) { grid.setAttribute("tabindex", "0"); grid.setAttribute("role", "region"); grid.setAttribute("aria-label", "Episodios"); }
+      else { grid.removeAttribute("tabindex"); grid.removeAttribute("role"); grid.removeAttribute("aria-label"); }
+    }
+    modoCarrusel();
+    if (mqCarrusel.addEventListener) mqCarrusel.addEventListener("change", modoCarrusel);
+    var pos = el("p", { class: "ep-pos", "aria-hidden": "true", text: "1 / " + lista.length });
+    var pend = false;
+    grid.addEventListener("scroll", function () {
+      if (pend) return; pend = true;
+      requestAnimationFrame(function () {
+        pend = false;
+        var hijos = grid.children; if (!hijos.length) return;
+        var paso = hijos.length > 1 ? hijos[1].offsetLeft - hijos[0].offsetLeft : 1;
+        var i = Math.round(grid.scrollLeft / paso);
+        if (grid.scrollLeft >= grid.scrollWidth - grid.clientWidth - 2) i = hijos.length - 1;
+        pos.textContent = (Math.min(i, hijos.length - 1) + 1) + " / " + hijos.length;
+      });
+    }, { passive: true });
+    return [grid, lista.length > 1 ? pos : null];
+  }
+
+  if (episodios.length) {
+    var cont = document.getElementById("episodios-contenido");
+    var publicados = episodios.filter(publicado);
+    if (publicados.length) {
+      // Destacado: el episodio publicado más reciente. Debajo, el resto (publicados y próximos).
+      var dest = publicados[0];
+      var resto = episodios.filter(function (e) { return e !== dest; }).slice(0, 6);
+      cont.replaceChildren.apply(cont, [
+        destacado(dest)].concat(resto.length ? cuadricula(resto, "ep-grid", true) : []).concat([
+        LINKS.youtube ? el("a", { class: "btn ep-mas", href: LINKS.youtube, target: "_blank", rel: "noopener", html: ICONO.yt + "<span>Ver todos los episodios en YouTube</span>" }) : null
+      ]).filter(Boolean));
+      var idUlt = ytId(dest.youtube || dest.youtubeId);
+      var cta = document.getElementById("cta-principal");
+      cta.href = "https://www.youtube.com/watch?v=" + idUlt;
+      cta.target = "_blank"; cta.rel = "noopener";
+      document.getElementById("cta-principal-txt").textContent = "Ver el episodio más reciente";
+      document.getElementById("cta-suscribir").setAttribute("data-link", "youtubeSuscribir");
+    } else {
+      // Ninguno publicado: los próximos episodios en orden 001, 002, 003, sin destacado.
+      var proximos = episodios.slice().sort(function (a, b) { return (parseInt(a.numero, 10) || 0) - (parseInt(b.numero, 10) || 0); }).slice(0, 6);
+      // Reutiliza el aviso que ya existe en el estado vacío ("Te avisamos en YouTube en cuanto salga." + Suscríbete)
+      var aviso = cont.querySelector(".ep-vacio__acciones");
+      if (aviso) { aviso.className = "ep-aviso"; }
+      cont.replaceChildren.apply(cont, cuadricula(proximos, "ep-grid ep-grid--solo", false).concat(aviso ? [aviso] : []).filter(Boolean));
+      document.getElementById("cta-suscribir").removeAttribute("data-link");
+      document.getElementById("cta-suscribir").hidden = true;
+    }
+  } else {
+    document.getElementById("cta-suscribir").removeAttribute("data-link");
+    document.getElementById("cta-suscribir").hidden = true;
+  }
+  aplicarLinks(document);
+
+  // ---------- Texto de plataformas según DT_CONFIG ----------
+  var plats = [LINKS.youtube && "YouTube", LINKS.spotify && "Spotify", LINKS.apple && "Apple Podcasts"].filter(Boolean);
+  var lista = plats.length > 1 ? plats.slice(0, -1).join(", ") + " y " + plats[plats.length - 1] : (plats[0] || "");
+  var pPlat = document.getElementById("episodios-plataformas");
+  if (pPlat) pPlat.textContent = "Conversaciones de unos 20 minutos" + (lista ? " en " + lista : "") + ".";
+
+  var sec = document.getElementById("cta-sec");
+  sec.hidden = !sec.querySelector("a:not([hidden])");
+
+  // ---------- Menú móvil ----------
+  var btnMenu = document.querySelector(".menu-btn");
+  var menu = document.getElementById("menu-movil");
+  function cerrarMenu() {
+    btnMenu.setAttribute("aria-expanded", "false"); btnMenu.setAttribute("aria-label", "Abrir menú");
+    menu.hidden = true; document.documentElement.classList.remove("menu-abierto");
+  }
+  function abrirMenu() {
+    btnMenu.setAttribute("aria-expanded", "true"); btnMenu.setAttribute("aria-label", "Cerrar menú");
+    menu.hidden = false; document.documentElement.classList.add("menu-abierto");
+    var primero = menu.querySelector("li:not([hidden]) a"); if (primero) primero.focus();
+  }
+  btnMenu.addEventListener("click", function () { if (menu.hidden) abrirMenu(); else cerrarMenu(); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) cerrarMenu(); });
+  // Tocar fuera del header cierra el menú
+  document.addEventListener("click", function (e) { if (!menu.hidden && !e.target.closest(".site-header")) cerrarMenu(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hidden) { cerrarMenu(); btnMenu.focus(); } });
+  window.matchMedia("(min-width: 1100px)").addEventListener("change", function (m) { if (m.matches) cerrarMenu(); });
+
+  // ---------- Sección activa en el menú ----------
+  var idsNav = ["objetivo", "nosotros", "episodios", "escuchar"];
+  var linksNav = document.querySelectorAll(".nav-desktop a, .nav-mobile a");
+  function marcar(id) {
+    linksNav.forEach(function (a) { if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+  }
+  if ("IntersectionObserver" in window) {
+    var visibles = {};
+    var obsNav = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) { visibles[en.target.id] = en.isIntersecting; });
+      var activo = idsNav.filter(function (id) { return visibles[id]; })[0];
+      marcar(activo || "");
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    idsNav.forEach(function (id) { var s = document.getElementById(id); if (s && !s.hidden) obsNav.observe(s); });
+
+    // ---------- Aparición suave de bloques ----------
+    if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      var bloques = document.querySelectorAll(".section .sec-head, .pilares, .conductores, .historia, #episodios-contenido, .cierre__top, .separador");
+      var obsRv = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("rv--in"); obsRv.unobserve(en.target); } });
+      }, { rootMargin: "0px 0px -8% 0px" });
+      bloques.forEach(function (b) { b.classList.add("rv"); obsRv.observe(b); });
+    }
+  }
+
+  // ---------- Bios plegables (el CSS solo las pliega por debajo de 768px) ----------
+  document.querySelectorAll("#nosotros .bio").forEach(function (bio, i) {
+    if (bio.querySelectorAll(".bio__texto").length < 1) return;
+    if (!bio.id) bio.id = "bio-" + (i + 1);
+    var btn = el("button", { class: "bio__mas", type: "button", "aria-expanded": "false", "aria-controls": bio.id, text: "Leer más" });
+    btn.addEventListener("click", function () {
+      var abierta = bio.classList.toggle("bio--plegada") === false;
+      btn.setAttribute("aria-expanded", abierta ? "true" : "false");
+      btn.textContent = abierta ? "Leer menos" : "Leer más";
+    });
+    bio.classList.add("bio--plegable", "bio--plegada");
+    bio.append(btn);
+  });
+
+  // ---------- Header: no repite logo ni "Suscríbete" mientras se ven los del hero ----------
+  var header = document.querySelector(".site-header");
+  var vigilados = [document.querySelector(".hero__logo"), document.getElementById("cta-principal")].filter(Boolean);
+  if (header && vigilados.length && "IntersectionObserver" in window) {
+    var aLaVista = new Map();
+    var hh = header.offsetHeight || 64;
+    // Estado inicial sin animación, para que no parpadee al cargar
+    var r0 = vigilados[0].getBoundingClientRect();
+    if (r0.bottom > hh && r0.top < window.innerHeight) {
+      header.classList.add("hero-a-la-vista", "sin-transicion");
+      requestAnimationFrame(function () { requestAnimationFrame(function () { header.classList.remove("sin-transicion"); }); });
+    }
+    var obsHero = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) { aLaVista.set(en.target, en.isIntersecting); });
+      var alguno = false; aLaVista.forEach(function (v) { if (v) alguno = true; });
+      header.classList.toggle("hero-a-la-vista", alguno);
+    }, { rootMargin: "-" + hh + "px 0px 0px 0px" });
+    vigilados.forEach(function (n) { obsHero.observe(n); });
+  }
+
+  // ---------- Numeración consecutiva (si una sección está oculta) ----------
+  var n = 0;
+  ["objetivo", "nosotros", "episodios", "escuchar"].forEach(function (id) {
+    var s = document.getElementById(id);
+    if (!s || s.hidden) return;
+    var num = String(++n).padStart(2, "0");
+    document.querySelectorAll('[data-num="' + id + '"]').forEach(function (x) { x.textContent = num; });
+  });
+
+  document.getElementById("anio").textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
