@@ -136,7 +136,7 @@ window.DT_CONFIG = {
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;display=swap">
 
 <style>
 /* ===== Tokens ===== */
@@ -156,9 +156,9 @@ window.DT_CONFIG = {
   --oscuro-linea:#3D3B37;
 
   /* Tipografía */
-  --f-sans:'Archivo', 'Archivo Respaldo', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --f-serif:'Newsreader', 'Newsreader Respaldo', Georgia, 'Times New Roman', serif;
-  --f-mono:'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --f-sans:'Bricolage Grotesque', 'Archivo Respaldo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-serif:'Bricolage Grotesque', 'Archivo Respaldo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mono:'Bricolage Grotesque', 'Archivo Respaldo', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --f-titular:var(--f-serif);
 
   /* Espaciado */
@@ -556,7 +556,7 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
 }
 .hero__logo{width:min(100%, 600px);--logo-trazo:24px}
 .tagline{margin-top:var(--s-3);font-family:var(--f-serif);font-weight:400;font-size:clamp(36px, 4.3vw, 62px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
-.tagline em{font-style:italic;color:var(--grafito)}
+.tagline em{font-style:normal;color:var(--grafito)}
 .cta{margin-top:var(--s-2)}
 @media (max-width:959px){.hero-a__foto .foto__img{aspect-ratio:4/3}}
 .h2{font-weight:400;font-size:var(--t-h2);line-height:1.1;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
@@ -574,7 +574,7 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
 }
 .cierre .eyebrow--regla{border-top-color:var(--oscuro-texto)}
 .pilar h3{font-weight:400;font-size:var(--t-h3);line-height:1.15}
-.lentes__palabras{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:clamp(28px, 3.6vw, 44px);line-height:1.1}
+.lentes__palabras{font-family:var(--f-serif);font-style:normal;font-weight:400;font-size:clamp(28px, 3.6vw, 44px);line-height:1.1}
 .bio h3{font-family:var(--f-titular);font-weight:400;font-size:var(--t-h3);line-height:1.15}
 .lt__titulo{font-weight:400}
 .ep-vacio h3{font-weight:400;font-size:clamp(32px, 4vw, 48px);line-height:1.08;margin-top:var(--s-3)}
@@ -583,6 +583,9 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
 .cierre h2{font-weight:400;font-size:clamp(30px, 3.4vw, 44px);line-height:1.12}
 .nav-mobile a{font-weight:400}
 
+/* Bricolage Grotesque: titulares con más peso */
+.h2,.tagline,.pilar h3,.lt__titulo,.ep-vacio h3,.ep-dest h3,.ep-card h3,.cierre h2,.bio h3,.ep-num__n,.nav-mobile a,.lentes__palabras{font-weight:600;letter-spacing:-.02em}
+.mono,.eyebrow,.hosts-line,.ep-meta,.lt__tag,.sectores__pista,.pie__copy,.pie__titulo,.pie__arriba,.nav-desktop a,.chip,.ep-pronto,.ep-num__exp,.ep-card__estado,.ep-invitado__tag,.foto figcaption{font-weight:500}
 </style>
 </head>
 <body class="tema-a">
@@ -975,6 +978,14 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
     if (!n) return "";
     return "EXP. " + (/^\d+$/.test(n) ? n.padStart(3, "0") : n);
   }
+  // Miniatura de YouTube en alta resolución (1280 px); si el video no la tiene, usa la de 640 y luego la de 480
+  function miniaturaYT(id) {
+    var img = el("img", { src: "https://i.ytimg.com/vi/" + id + "/maxresdefault.jpg", alt: "", loading: "lazy", width: "1280", height: "720" });
+    var respaldo = ["sddefault", "hqdefault"];
+    img.addEventListener("error", function () { if (respaldo.length) img.src = "https://i.ytimg.com/vi/" + id + "/" + respaldo.shift() + ".jpg"; });
+    img.addEventListener("load", function () { if (img.naturalWidth <= 120 && respaldo.length) img.src = "https://i.ytimg.com/vi/" + id + "/" + respaldo.shift() + ".jpg"; });
+    return img;
+  }
   function publicado(ep) { return !!ytId(ep.youtube || ep.youtubeId); }
   function metaEpisodio(ep, sinDuracion) {
     var partes = [];
@@ -1021,7 +1032,7 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
     if (!id) { caja.append(miniaturaMarca()); return caja; }
     var titulo = (expediente(ep) ? expediente(ep) + ": " : "") + tituloEpisodio(ep);
     var btn = el("button", { class: "player__btn", type: "button", "aria-label": "Reproducir " + titulo },
-      el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy", width: "480", height: "360" }),
+      miniaturaYT(id),
       el("span", { class: "player__play", html: ICONO.yt + "<span>Ver episodio</span>" }));
     btn.addEventListener("click", function () {
       var f = el("iframe", {
@@ -1073,7 +1084,7 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
     }
     var url = "https://www.youtube.com/watch?v=" + id;
     var thumb = el("a", { class: "thumb", href: url, target: "_blank", rel: "noopener", tabindex: "-1", "aria-hidden": "true" },
-      el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy", width: "480", height: "360" }),
+      miniaturaYT(id),
       ep.duracion ? el("span", { class: "thumb__dur", text: ep.duracion }) : null);
     return el("article", { class: "ep-card" },
       thumb,
