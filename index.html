@@ -1129,7 +1129,8 @@ a{transition:color .15s ease, text-decoration-color .15s ease}
     if (publicados.length) {
       // Destacado: el episodio publicado más reciente. Debajo, el resto (publicados y próximos).
       var dest = publicados[0];
-      var resto = episodios.filter(function (e) { return e !== dest; }).slice(0, 6);
+      // Debajo del destacado: en orden de número (002, 003, 004), de izquierda a derecha
+      var resto = episodios.filter(function (e) { return e !== dest; }).sort(function (a, b) { return (parseInt(a.numero, 10) || 0) - (parseInt(b.numero, 10) || 0); }).slice(0, 6);
       cont.replaceChildren.apply(cont, [
         destacado(dest)].concat(resto.length ? cuadricula(resto, "ep-grid", true) : []).concat([
         LINKS.youtube ? el("a", { class: "btn ep-mas", href: LINKS.youtube, target: "_blank", rel: "noopener", html: ICONO.yt + "<span>Ver todos los episodios en YouTube</span>" }) : null
